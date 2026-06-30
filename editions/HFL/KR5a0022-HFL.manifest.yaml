@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR5a0022/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0022/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 元始五老赤書玉篇真文天書經
+  date: '2015-08-28 23:35:02.812306'
+  source:
+    repository: kanripo
+    path: KR5a0022
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0022_000-HFL.yaml, hash: 'sha256:bd8977780adf91d43fd0c17e9e774e482a07f585067a27af850743ecf0563bd4'}
+  - {seq: 1, filename: KR5a0022_001-HFL.yaml, hash: 'sha256:9cb5da9a12693f917305f7a49cc6a1c4b867418a4c87e24f671f1907892cdd8d'}
+  - {seq: 2, filename: KR5a0022_002-HFL.yaml, hash: 'sha256:2afa59199efe249c63895dadd825be0a3e82de0f8bc4e3790cc7cd94905dbd37'}
+  - {seq: 3, filename: KR5a0022_003-HFL.yaml, hash: 'sha256:f9944a48d2f084bee217ebfb35b23469734941355b8f565d4a741d13d850eb46'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5a0022_001-HFL.markers.yaml, hash: 'sha256:152549de67b823b58700b0552b47d60a275f8f7a39845c872f03aac5515ed94e'}
+  - {seq: 2, role: markers, filename: assets/KR5a0022_002-HFL.markers.yaml, hash: 'sha256:a17914800df02a5c2fbf81cc5f69dea1b8fb64d1bf5dfbfa8fc50c1468c4de0e'}
+  - {seq: 3, role: markers, filename: assets/KR5a0022_003-HFL.markers.yaml, hash: 'sha256:68d9bdde1b64455fe0cefcd35006fb8fca81c59c94afcbb15366d1df51daa898'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5a0022_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 5385
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0022_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 3950
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5a0022_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 4982
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:b39740c24c1c42d82305c394f441fa304435df7ffcf2f3250f0c355c6f1a3a60
