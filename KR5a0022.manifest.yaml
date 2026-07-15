@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5a0022/v1
 canonical_location: https://kanripo.org/bkk/KR5a0022/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 元始五老赤書玉篇真文天書經
   identifiers:
@@ -32,13 +32,13 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR5a0022_000.yaml, hash: 'sha256:eb346a83a9c78e055a213adc64a8596b8954a36a38f7169cb34a29d65ee37e3c'}
-  - {seq: 1, filename: KR5a0022_001.yaml, hash: 'sha256:85ed965327525941aad11eeb094dadc01dce592471642da87ee10765fb27f2ed'}
-  - {seq: 2, filename: KR5a0022_002.yaml, hash: 'sha256:4817b9a0bd0f9b571766b0bead6daa5823ccba25ce0dbf8aae59242c8367d645'}
-  - {seq: 3, filename: KR5a0022_003.yaml, hash: 'sha256:0d01ada8b3e2a21e4fa7bcf98a94ffa75d082f9176631f8f51c1aa3eb3a38d02'}
+  - {seq: 1, filename: KR5a0022_001.yaml, hash: 'sha256:eb04febb25b3d6d909c8455f55bd5a956c4f9958c420ee86191fe0bdef70eea2'}
+  - {seq: 2, filename: KR5a0022_002.yaml, hash: 'sha256:e6c28a2936fc50eb54802e035b9420010f3fed14a4b340b71f71daeaa01ceb26'}
+  - {seq: 3, filename: KR5a0022_003.yaml, hash: 'sha256:8fe73883b7be85cf5e654a3722f9cd53410a93c10af8b32ef23988dd89d396eb'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5a0022_001.markers.yaml, hash: 'sha256:4a16311e33962882af3824b616fbd208cd10b93f6e0364d0dee66af9583f09f8'}
-  - {seq: 2, role: markers, filename: assets/KR5a0022_002.markers.yaml, hash: 'sha256:014bbdeb8e9c3a7670ad71b8fc5cc5b7dd7f7b404997aa6d78503abc6ebe0fe7'}
-  - {seq: 3, role: markers, filename: assets/KR5a0022_003.markers.yaml, hash: 'sha256:04913a7d12760b1af3e0ae3b6cfbaac45d6bafe8023ef0fc0a1a86f9951164aa'}
+  - {seq: 1, role: markers, filename: assets/KR5a0022_001.markers.yaml, hash: 'sha256:edbde89128314bd781ae725288ac0022411104564d062edd02b6d7c86dd36bf5'}
+  - {seq: 2, role: markers, filename: assets/KR5a0022_002.markers.yaml, hash: 'sha256:ad47449e572e618a8f7314af0f05a4314e9638c35e14c5c7aaff816bbdc19067'}
+  - {seq: 3, role: markers, filename: assets/KR5a0022_003.markers.yaml, hash: 'sha256:3093567dfdbe4da371655491a508809742dc6e56375f349ab880e92130f24b21'}
 table_of_contents:
 - ref:
     seq: 1
@@ -70,4 +70,7 @@ table_of_contents:
   label: juan 003
   type: section
   level: 1
-hash: sha256:41f6d3bba2d7136045ab16e5b9e2ce5c18b6b9543d6825f8eaebd1565cbad000
+hash: sha256:ec9512050eaf8b17dd85b11023b189fab734d1218bdaef1df31193d6c4b1655f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
